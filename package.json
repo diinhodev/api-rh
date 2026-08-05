@@ -4,6 +4,10 @@
   "main": "index.js",
   "license": "MIT",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  },
+  "repository": "https://github.com/diinhodev/api-rh.git",
+  "author": "'diinhodev' <'diinhobass189@gmail.com'>"
 }
